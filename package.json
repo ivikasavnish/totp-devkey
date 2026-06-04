@@ -1,0 +1,25 @@
+{
+  "name": "totp-devkey",
+  "version": "1.0.0",
+  "description": "Developer CLI for TOTP — save keys, get codes, scan QR screenshots",
+  "type": "module",
+  "bin": {
+    "totp": "./bin/totp.js"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "jimp": "^0.22.12",
+    "jsqr": "^1.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["totp", "2fa", "authenticator", "developer", "cli"],
+  "license": "MIT"
+}
