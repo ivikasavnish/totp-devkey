@@ -4,7 +4,15 @@
   "description": "Developer CLI for TOTP — save keys, get codes, scan QR screenshots",
   "type": "module",
   "bin": {
-    "totp": "./bin/totp.js"
+    "totp": "bin/totp.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivikasavnish/totp-devkey.git"
+  },
+  "homepage": "https://github.com/ivikasavnish/totp-devkey#readme",
+  "bugs": {
+    "url": "https://github.com/ivikasavnish/totp-devkey/issues"
   },
   "files": [
     "bin",
